@@ -1,6 +1,6 @@
-# Customer-Segmentation using K-Means Clustering
+# Customer Segmentation using K-Means Clustering
 
-> **Status:** Academic Prototype (Baseline Version) <br>
+> **Status:** Academic Prototype<br>
 > **Model Used:** K-Means Clustering <br>
 > **Future Direction:** Extended Academic Experimentation <br>
 
@@ -66,6 +66,7 @@ This is a classroom-scale prototype and therefore:
 - Add quantitative cluster validation metrics (Silhouette, Davis-Bouldin).
 - Improve preprocessing and feature engineering.
 - Package and pipeline into reusable modules.
+- 
 
 ---
 
