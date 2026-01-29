@@ -51,7 +51,7 @@ Raw data files are not included in this repository. Please download them directl
 
 ---
 
-## Current Limitations (V1.0)
+## Current Limitations
 
 This is a classroom-scale prototype and therefore:
 - Trained on a small dataset.
