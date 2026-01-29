@@ -31,6 +31,7 @@ While the current implementation is intentionally minimal, this project is being
 ## Dataset
 
 - Source: Kaggle
+- Dataset: Online Retail II UCI
 - Link: https://www.kaggle.com/datasets/mashlyn/online-retail-ii-uci
 
 Raw data files are not included in this repository. Please download them directly from the official source.
